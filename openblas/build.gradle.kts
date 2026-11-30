@@ -52,6 +52,8 @@ publishing {
                     developer {
                         id.set("EgorkaKulikov")
                         name.set("Egor Kulikov")
+                        organization.set("Saint Petersburg State University")
+                        organizationUrl.set("https://spbu.ru")
                     }
                 }
                 scm {

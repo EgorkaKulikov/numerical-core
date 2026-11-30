@@ -1,5 +1,7 @@
 numerical-core
-Copyright 2026 Egor Kulikov
+Copyright 2026 Saint Petersburg State University
+Author: Egor Kulikov
+Developed under Russian Science Foundation project No. 26-71-00004.
 
 This software is distributed under the Apache License 2.0 (see LICENSE).
 It uses dev.ludovic.netlib (MIT License) to access BLAS/LAPACK.
