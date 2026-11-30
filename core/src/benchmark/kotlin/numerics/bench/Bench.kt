@@ -68,7 +68,7 @@ public fun main(args: Array<String>) {
     println("date: ${ZonedDateTime.now().format(DateTimeFormatter.ISO_OFFSET_DATE_TIME)}")
     println()
     println("Time in ms: median of 5 runs after 3 warm-ups (conditionInf and symmetricEigenvalues: median of 3).")
-    println("conditionInf and symmetricEigenvalues are measured only for n ≤ 1024; otherwise "—".")
+    println("conditionInf and symmetricEigenvalues are measured only for n ≤ 1024; otherwise \"—\".")
     println()
     println("| n | solve | matMat | matVec | matTransVec | atWa | conditionInf | conditionEstimate | symmetricEigenvalues |")
     println("|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
